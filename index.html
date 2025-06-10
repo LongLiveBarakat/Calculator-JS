@@ -10,24 +10,25 @@
 
 <body>
     <div class="calculator">
-        <div class="display">123</div>
+        <div class="display" id="display">0</div>
         <div class="buttons">
-            <button class="button">7</button>
-            <button class="button">8</button>
-            <button class="button">9</button>
-            <button class="button operator">+</button>
-            <button class="button">4</button>
-            <button class="button">5</button>
-            <button class="button">6</button>
-            <button class="button operator">→</button>
-            <button class="button">1</button>
-            <button class="button">2</button>
-            <button class="button">3</button>
-            <button class="button operator">x</button>
-            <button class="button wide">0</button>
-            <button class="button">.</button>
-            <button class="button operator">÷</button>
-            <button class="button equals">=</button>
+            <button class="button" data-number>7</button>
+            <button class="button" data-number>8</button>
+            <button class="button" data-number>9</button>
+            <button class="button operator" data-operation>+</button>
+            <button class="button" data-number>4</button>
+            <button class="button" data-number>5</button>
+            <button class="button" data-number>6</button>
+            <button class="button operator" data-operation>−</button> <!-- Changed to minus -->
+            <button class="button" data-number>1</button>
+            <button class="button" data-number>2</button>
+            <button class="button" data-number>3</button>
+            <button class="button operator" data-operation>×</button> <!-- Changed to × -->
+            <button class="button wide" data-number>0</button>
+            <button class="button" data-number>.</button>
+            <button class="button operator" data-operation>÷</button>
+            <button class="button equals" data-equals>=</button>
+            <button class="button" data-clear>AC</button> <!-- Added clear button -->
         </div>
     </div>
 
