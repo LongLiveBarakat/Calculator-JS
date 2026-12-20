@@ -38,7 +38,6 @@ function chooseOperation(op) {
   currentInput = "0";
 }
 
-// Perform calculation
 function calculate() {
   let computation;
   const prev = parseFloat(previousInput);
@@ -99,5 +98,4 @@ clearButton.addEventListener("click", () => {
   clear();
 });
 
-// Initialize display
 updateDisplay();
